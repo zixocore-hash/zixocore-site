@@ -5,163 +5,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#080b12">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="ZixoCore — independent game development studio. Discover our projects, approach, and contact information.">
+  <meta name="description" content="ZixoCore — independent game development studio.">
   <meta property="og:title" content="ZixoCore — Independent Game Studio">
   <meta property="og:description" content="Ideas into experiences. Independent game development focused on strategy and simulation.">
   <meta property="og:type" content="website">
   <title>ZixoCore — Independent Game Studio</title>
   <style>
-    :root{
-      color-scheme:dark;
-      --bg:#070a11;--bg-soft:#0b101a;--panel:#0e1521;--panel-hi:#121c2b;
-      --line:rgba(174,198,232,.14);--line-hi:rgba(174,198,232,.25);
-      --text:#f3f6fb;--muted:#a0aec1;--dim:#718199;
-      --blue:#b8d2fa;--blue2:#789dce;--max:1200px;
-      --radius:16px;--shadow:0 24px 70px rgba(0,0,0,.28);
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:92px}
-    body{margin:0;min-width:320px;background:
-      radial-gradient(ellipse at 78% -8%,rgba(57,91,145,.22),transparent 36%),
-      radial-gradient(ellipse at -10% 42%,rgba(35,60,100,.13),transparent 34%),var(--bg);
-      color:var(--text);font:15px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-      -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.12;
-      background-image:linear-gradient(rgba(160,190,230,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(160,190,230,.06) 1px,transparent 1px);
-      background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
-    a{color:inherit;text-decoration:none}
-    a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-    .wrap{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
-    .topline{height:2px;background:linear-gradient(90deg,transparent,#7198cf 48%,transparent)}
-    .site-header{position:sticky;top:0;z-index:50;background:rgba(7,10,17,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-    .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:inline-flex;align-items:center;gap:13px;font-size:13px;font-weight:850;letter-spacing:.2em;white-space:nowrap}
-    .logo{width:39px;height:39px;border:1px solid rgba(184,210,250,.45);border-radius:12px;display:grid;place-items:center;
-      background:linear-gradient(145deg,#1c2d47,#0b111c);color:#e0ecff;font-size:19px;letter-spacing:-.08em;box-shadow:0 0 28px rgba(93,139,202,.13)}
-    .nav-links{display:flex;align-items:center;gap:clamp(16px,3vw,34px);color:#aab7c9;font-size:12px}
-    .nav-links a{transition:color .2s ease}
-    .nav-links a:hover{color:#fff}
-    .nav-links .nav-cta{padding:9px 14px;border:1px solid var(--line-hi);border-radius:8px;color:#e4edfa}
-    .menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:9px;color:var(--text);padding:9px 11px;font:inherit}
+    :root{color-scheme:dark;--bg:#070a11;--panel:#101827;--line:rgba(174,198,232,.15);--line2:rgba(174,198,232,.27);--text:#f3f6fb;--muted:#a0aec1;--blue:#b8d2fa;--blue2:#789dce;--max:1200px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{margin:0;min-width:320px;background:radial-gradient(ellipse at 78% -8%,rgba(57,91,145,.24),transparent 36%),radial-gradient(ellipse at -10% 42%,rgba(35,60,100,.14),transparent 34%),var(--bg);color:var(--text);font:15px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.11;background-image:linear-gradient(rgba(160,190,230,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(160,190,230,.07) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+    a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    .wrap{width:min(var(--max),calc(100% - 56px));margin-inline:auto}.topline{height:2px;background:linear-gradient(90deg,transparent,#7198cf 48%,transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,10,17,.84);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:13px;font-size:13px;font-weight:850;letter-spacing:.2em;white-space:nowrap}
+    .logo{width:39px;height:39px;border:1px solid rgba(184,210,250,.45);border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#1c2d47,#0b111c);color:#e0ecff;font-size:19px;box-shadow:0 0 28px rgba(93,139,202,.13)}
+    nav{display:flex;align-items:center;gap:clamp(16px,3vw,34px);color:#aab7c9;font-size:12px}nav a{transition:color .2s}nav a:hover{color:#fff}.nav-cta{padding:9px 14px;border:1px solid var(--line2);border-radius:8px;color:#e4edfa}
     .hero{position:relative;min-height:min(760px,calc(100svh - 80px));display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
-    .hero:before{content:"";position:absolute;right:-170px;top:50%;width:min(58vw,690px);aspect-ratio:1;transform:translateY(-52%);
-      border:1px solid rgba(155,190,239,.12);border-radius:50%;box-shadow:0 0 0 55px rgba(155,190,239,.025),0 0 0 110px rgba(155,190,239,.018),0 0 0 165px rgba(155,190,239,.012);pointer-events:none}
-    .hero:after{content:"";position:absolute;right:8%;top:20%;width:220px;height:220px;border-radius:50%;background:rgba(85,130,195,.10);filter:blur(75px);pointer-events:none}
-    .hero-inner{position:relative;z-index:1;max-width:850px;padding:clamp(82px,12vw,150px) 0 clamp(72px,10vw,120px)}
-    .eyebrow{display:flex;align-items:center;gap:11px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.23em;text-transform:uppercase}
-    .eyebrow:before{content:"";width:27px;height:1px;background:var(--blue2);flex:0 0 auto}
-    h1{font-size:clamp(54px,9.2vw,112px);line-height:.94;letter-spacing:-.082em;margin:27px 0 26px;font-weight:790}
-    .gradient{background:linear-gradient(105deg,#f7f9ff 4%,#b8d2fa 56%,#7299ce);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero:before{content:"";position:absolute;right:-170px;top:50%;width:min(58vw,690px);aspect-ratio:1;transform:translateY(-52%);border:1px solid rgba(155,190,239,.12);border-radius:50%;box-shadow:0 0 0 55px rgba(155,190,239,.025),0 0 0 110px rgba(155,190,239,.018),0 0 0 165px rgba(155,190,239,.012)}
+    .hero:after{content:"";position:absolute;right:8%;top:20%;width:220px;height:220px;border-radius:50%;background:rgba(85,130,195,.10);filter:blur(75px)}
+    .hero-inner{position:relative;z-index:1;max-width:850px;padding:clamp(82px,12vw,150px) 0}
+    .eyebrow{display:flex;align-items:center;gap:11px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.23em;text-transform:uppercase}.eyebrow:before{content:"";width:27px;height:1px;background:var(--blue2)}
+    h1{font-size:clamp(54px,9.2vw,112px);line-height:.94;letter-spacing:-.082em;margin:27px 0 26px;font-weight:790}.gradient{background:linear-gradient(105deg,#f7f9ff 4%,#b8d2fa 56%,#7299ce);-webkit-background-clip:text;background-clip:text;color:transparent}
     .lead{max-width:650px;color:#aab7c9;font-size:clamp(15px,1.7vw,19px);line-height:1.85}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:46px;padding:12px 18px;border:1px solid var(--line-hi);border-radius:9px;font-size:12px;font-weight:750;letter-spacing:.015em;transition:transform .2s ease,border-color .2s ease,background .2s ease}
-    .btn:hover{transform:translateY(-2px);border-color:rgba(184,210,250,.55)}
-    .btn.primary{background:linear-gradient(135deg,#e3eeff,#a9c8f4);color:#101927;border-color:#d4e5ff;box-shadow:0 8px 28px rgba(112,157,218,.13)}
-    .btn .arrow{font-size:16px;line-height:1}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:46px;padding:12px 18px;border:1px solid var(--line2);border-radius:9px;font-size:12px;font-weight:750;transition:transform .2s,border-color .2s,background .2s}
+    .btn:hover{transform:translateY(-2px);border-color:rgba(184,210,250,.55)}.btn.primary{background:linear-gradient(135deg,#e3eeff,#a9c8f4);color:#101927;border-color:#d4e5ff;box-shadow:0 8px 28px rgba(112,157,218,.13)}
     .hero-meta{margin-top:clamp(42px,7vw,76px);padding-top:18px;border-top:1px solid var(--line);display:flex;gap:clamp(14px,3vw,34px);flex-wrap:wrap;color:#8292a8;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-    section{padding:clamp(76px,10vw,118px) 0;border-bottom:1px solid var(--line)}
-    .section-head{display:flex;justify-content:space-between;align-items:end;gap:36px;margin-bottom:38px}
-    .section-index{color:#7891b4;font-size:10px;font-weight:750;letter-spacing:.2em}
-    h2{font-size:clamp(32px,5.4vw,55px);line-height:1.06;letter-spacing:-.06em;margin:15px 0 0;font-weight:760}
-    .section-intro{max-width:470px;color:var(--muted);font-size:13px;line-height:1.9;margin:0}
-    .about-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);gap:16px}
-    .panel{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(19,29,45,.9),rgba(10,15,24,.94));box-shadow:var(--shadow)}
-    .about-main{padding:clamp(24px,4vw,38px)}
-    .about-main p{max-width:710px;color:#b0bdce;font-size:15px;line-height:1.95;margin:20px 0 0}
-    .focus-card{padding:clamp(24px,4vw,38px);display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
-    .stat-label{color:#8295af;font-size:9px;font-weight:750;letter-spacing:.2em;text-transform:uppercase}
-    .stat-big{font-size:clamp(27px,4vw,40px);line-height:1.08;letter-spacing:-.06em;font-weight:760;margin:20px 0 10px}
-    .stat-copy{color:var(--muted);font-size:11px}
-    .project{overflow:hidden}
-    .project-art{min-height:clamp(235px,35vw,360px);padding:clamp(24px,5vw,48px);display:flex;flex-direction:column;justify-content:space-between;position:relative;isolation:isolate;
-      background:radial-gradient(ellipse at 77% 26%,rgba(116,161,224,.32),transparent 27%),radial-gradient(ellipse at 55% 120%,rgba(61,91,137,.3),transparent 48%),linear-gradient(125deg,#1b2d47,#111b2b 55%,#0a101a)}
+    section{padding:clamp(76px,10vw,118px) 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:36px;margin-bottom:38px}
+    .section-index{color:#7891b4;font-size:10px;font-weight:750;letter-spacing:.2em}h2{font-size:clamp(32px,5.4vw,55px);line-height:1.06;letter-spacing:-.06em;margin:15px 0 0;font-weight:760}
+    .section-intro{max-width:470px;color:var(--muted);font-size:13px;line-height:1.9;margin:0}.about-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);gap:16px}
+    .panel{border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,rgba(19,29,45,.9),rgba(10,15,24,.94));box-shadow:0 24px 70px rgba(0,0,0,.25)}
+    .about-main,.focus-card{padding:clamp(24px,4vw,38px)}.about-main p{max-width:710px;color:#b0bdce;font-size:15px;line-height:1.95;margin:20px 0 0}
+    .focus-card{display:flex;flex-direction:column;justify-content:space-between;min-height:220px}.stat-label{color:#8295af;font-size:9px;font-weight:750;letter-spacing:.2em;text-transform:uppercase}
+    .stat-big{font-size:clamp(27px,4vw,40px);line-height:1.08;letter-spacing:-.06em;font-weight:760;margin:20px 0 10px}.stat-copy{color:var(--muted);font-size:11px}
+    .project{overflow:hidden}.project-art{min-height:clamp(235px,35vw,360px);padding:clamp(24px,5vw,48px);display:flex;flex-direction:column;justify-content:space-between;position:relative;isolation:isolate;background:radial-gradient(ellipse at 77% 26%,rgba(116,161,224,.32),transparent 27%),radial-gradient(ellipse at 55% 120%,rgba(61,91,137,.3),transparent 48%),linear-gradient(125deg,#1b2d47,#111b2b 55%,#0a101a)}
     .project-art:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.42;background:linear-gradient(90deg,transparent 49.7%,rgba(190,215,255,.12) 50%,transparent 50.3%),linear-gradient(0deg,transparent 49.7%,rgba(190,215,255,.1) 50%,transparent 50.3%);background-size:52px 52px;mask-image:linear-gradient(90deg,transparent,#000 65%)}
     .project-art:after{content:"";position:absolute;z-index:-1;right:12%;top:17%;width:clamp(115px,19vw,210px);aspect-ratio:1;border:1px solid rgba(195,219,255,.26);border-radius:50%;box-shadow:0 0 0 18px rgba(195,219,255,.035),0 0 0 40px rgba(195,219,255,.025)}
-    .project-label{font-size:9px;font-weight:750;letter-spacing:.22em;text-transform:uppercase;color:#c6dafa}
-    .project-wordmark{font-size:clamp(36px,7vw,76px);font-weight:900;letter-spacing:-.085em;line-height:.95}
+    .project-label{font-size:9px;font-weight:750;letter-spacing:.22em;text-transform:uppercase;color:#c6dafa}.project-wordmark{font-size:clamp(36px,7vw,76px);font-weight:900;letter-spacing:-.085em;line-height:.95}
     .project-wordmark span{display:block;font-size:.24em;letter-spacing:.34em;margin:15px 0 0 5px;color:#c0d1e9}
-    .project-body{padding:clamp(23px,4vw,36px);display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap}
-    .project-copy{max-width:720px}
-    .status{display:inline-flex;align-items:center;gap:8px;color:#c3d5ed;font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
-    .status:before{content:"";width:7px;height:7px;border-radius:50%;background:#8db9f0;box-shadow:0 0 12px #83b2ed}
+    .project-body{padding:clamp(23px,4vw,36px);display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap}.project-copy{max-width:720px}
+    .status{display:inline-flex;align-items:center;gap:8px;color:#c3d5ed;font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#8db9f0;box-shadow:0 0 12px #83b2ed}
     .project-copy p{color:var(--muted);font-size:13px;line-height:1.9;margin:12px 0 0}
-    .values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-    .value{padding:clamp(22px,3vw,30px);border:1px solid var(--line);border-radius:13px;background:rgba(15,22,34,.72);transition:transform .2s ease,border-color .2s ease}
-    .value:hover{transform:translateY(-4px);border-color:var(--line-hi)}
-    .value-num{color:#83a3ce;font-size:9px;font-weight:800;letter-spacing:.18em}
-    .value h3{font-size:16px;letter-spacing:-.02em;margin:21px 0 8px}
-    .value p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
-    .contact-panel{display:flex;justify-content:space-between;align-items:center;gap:38px;padding:clamp(25px,5vw,48px);border:1px solid rgba(169,202,255,.2);border-radius:var(--radius);
-      background:radial-gradient(ellipse at 87% 0%,rgba(77,119,178,.19),transparent 43%),linear-gradient(130deg,#111b2a,#0c121d)}
+    .values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.value{padding:clamp(22px,3vw,30px);border:1px solid var(--line);border-radius:13px;background:rgba(15,22,34,.72);transition:transform .2s,border-color .2s}
+    .value:hover{transform:translateY(-4px);border-color:var(--line2)}.value-num{color:#83a3ce;font-size:9px;font-weight:800;letter-spacing:.18em}.value h3{font-size:16px;letter-spacing:-.02em;margin:21px 0 8px}.value p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+    .contact-panel{display:flex;justify-content:space-between;align-items:center;gap:38px;padding:clamp(25px,5vw,48px);border:1px solid rgba(169,202,255,.2);border-radius:16px;background:radial-gradient(ellipse at 87% 0%,rgba(77,119,178,.19),transparent 43%),linear-gradient(130deg,#111b2a,#0c121d)}
     .contact-copy{max-width:590px}.contact-copy p{color:var(--muted);font-size:13px;line-height:1.9;margin:17px 0 0}
-    .contact-links{display:flex;flex-direction:column;gap:10px;min-width:min(270px,100%)}
-    .contact-link{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 15px;border:1px solid var(--line);border-radius:9px;background:rgba(5,9,16,.22);font-size:12px;transition:border-color .2s,background .2s}
-    .contact-link:hover{border-color:rgba(184,210,250,.5);background:rgba(45,67,99,.2)}
-    .contact-link .kind{display:block;color:#8292a8;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:2px}
-    .contact-link .value{font-size:12px;color:#dce8f9;overflow-wrap:anywhere}
-    .contact-link .out{color:var(--blue);font-size:16px}
-    footer{padding:26px 0 max(30px,env(safe-area-inset-bottom));color:#77869b;font-size:10px;letter-spacing:.06em}
-    .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-    .back-top{color:#b5c9e5}
+    .contact-links{display:flex;flex-direction:column;gap:10px;min-width:min(285px,100%)}.contact-link{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 15px;border:1px solid var(--line);border-radius:9px;background:rgba(5,9,16,.22);font-size:12px;transition:border-color .2s,background .2s}
+    .contact-link:hover{border-color:rgba(184,210,250,.5);background:rgba(45,67,99,.2)}.kind{display:block;color:#8292a8;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:2px}.value-text{font-size:12px;color:#dce8f9;overflow-wrap:anywhere}.out{color:var(--blue);font-size:16px}
+    footer{padding:26px 0 max(30px,env(safe-area-inset-bottom));color:#77869b;font-size:10px;letter-spacing:.06em}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.back-top{color:#b5c9e5}
     @media(min-width:1500px){.hero-inner{max-width:900px}.hero{min-height:780px}}
-    @media(max-width:800px){
-      .wrap{width:min(var(--max),calc(100% - 40px))}
-      .nav{min-height:72px}
-      .nav-links{gap:17px}
-      .hero{min-height:650px;min-height:min(720px,calc(100svh - 72px))}
-      .hero:before{right:-280px;width:620px}
-      .section-head{align-items:start;flex-direction:column;gap:16px}
-      .section-intro{max-width:650px}
-      .contact-panel{align-items:stretch;flex-direction:column}
-      .contact-links{width:100%;min-width:0}
-    }
-    @media(max-width:560px){
-      .wrap{width:calc(100% - 32px)}
-      .nav{gap:12px;min-height:68px}
-      .brand{font-size:12px;gap:10px}.logo{width:35px;height:35px}
-      .nav-links{gap:13px;font-size:10px}.nav-links .nav-cta{padding:7px 9px}
-      .hero{min-height:620px}
-      .hero-inner{padding:76px 0 66px}
-      h1{font-size:clamp(50px,14vw,72px);margin:23px 0}
-      .lead{font-size:14px;line-height:1.85}
-      .hero-meta{font-size:8px;gap:12px 18px;line-height:1.5}
-      .actions{gap:9px}.btn{min-height:44px;padding:11px 13px;font-size:11px}
-      section{padding:72px 0}
-      .about-grid{grid-template-columns:1fr}
-      .focus-card{min-height:190px}
-      .values{grid-template-columns:1fr;gap:11px}
-      .value{padding:23px}.value h3{margin-top:14px}
-      .project-art{min-height:225px}.project-art:after{right:8%;top:23%}
-      .project-wordmark{font-size:clamp(34px,11vw,52px)}
-      .project-body{align-items:start}
-      .project-body .btn{width:100%}
-      .contact-panel{padding:24px 20px}
-      .contact-link{padding:12px}
-      .footer-inner{flex-direction:column;gap:8px}
-    }
-    @media(max-width:370px){
-      .nav{align-items:flex-start;flex-direction:column;padding:12px 0}
-      .nav-links{width:100%;justify-content:space-between}
-      .hero{min-height:590px}
-      .actions .btn{width:100%}
-      h1{font-size:49px}
-    }
-    @media(prefers-reduced-motion:reduce){
-      html{scroll-behavior:auto}
-      *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
-    }
+    @media(max-width:800px){.wrap{width:min(var(--max),calc(100% - 40px))}.nav{min-height:72px}.nav-links{gap:17px}.hero{min-height:min(720px,calc(100svh - 72px))}.hero:before{right:-280px;width:620px}.section-head{align-items:start;flex-direction:column;gap:16px}.section-intro{max-width:650px}.contact-panel{align-items:stretch;flex-direction:column}.contact-links{width:100%;min-width:0}}
+    @media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav{gap:12px;min-height:68px}.brand{font-size:12px;gap:10px}.logo{width:35px;height:35px}.nav-links{gap:13px;font-size:10px}.nav-cta{padding:7px 9px}.hero{min-height:620px}.hero-inner{padding:76px 0 66px}h1{font-size:clamp(50px,14vw,72px);margin:23px 0}.lead{font-size:14px;line-height:1.85}.hero-meta{font-size:8px;gap:12px 18px;line-height:1.5}.actions{gap:9px}.btn{min-height:44px;padding:11px 13px;font-size:11px}section{padding:72px 0}.about-grid{grid-template-columns:1fr}.focus-card{min-height:190px}.values{grid-template-columns:1fr;gap:11px}.value{padding:23px}.value h3{margin-top:14px}.project-art{min-height:225px}.project-art:after{right:8%;top:23%}.project-wordmark{font-size:clamp(34px,11vw,52px)}.project-body{align-items:start}.project-body .btn{width:100%}.contact-panel{padding:24px 20px}.contact-link{padding:12px}.footer-inner{flex-direction:column;gap:8px}}
+    @media(max-width:370px){.nav{align-items:flex-start;flex-direction:column;padding:12px 0}.nav-links{width:100%;justify-content:space-between}.hero{min-height:590px}.actions .btn{width:100%}h1{font-size:49px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
   <div class="topline"></div>
-  <header class="site-header">
+  <header>
     <div class="wrap nav">
       <a class="brand" href="#home" aria-label="ZixoCore home"><span class="logo">Z</span><span>ZIXOCORE</span></a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about">Studio</a>
-        <a href="#projects">Projects</a>
-        <a href="#approach">Approach</a>
-        <a class="nav-cta" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about" data-i18n="nav_about">Studio</a><a href="#projects" data-i18n="nav_projects">Projects</a><a href="#approach" data-i18n="nav_approach">Approach</a><a class="nav-cta" href="#contact"><span data-i18n="nav_contact">Contact</span> ↗</a>
       </nav>
     </div>
   </header>
@@ -170,103 +75,115 @@
     <div class="wrap" id="home">
       <div class="hero">
         <div class="hero-inner">
-          <div class="eyebrow">Independent game development studio</div>
-          <h1>Ideas into<br><span class="gradient">experiences.</span></h1>
-          <p class="lead">We create strategy-focused worlds where interconnected systems, meaningful decisions, and attention to detail shape the experience.</p>
-          <div class="actions">
-            <a class="btn primary" href="#projects">Explore our work <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="btn" href="#contact">Contact the studio <span class="arrow" aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-meta"><span>Independent development</span><span>Strategy &amp; simulation</span><span>Driven by detail</span></div>
+          <div class="eyebrow" data-i18n="hero_eyebrow">Independent game development studio</div>
+          <h1><span data-i18n="hero_title_1">Ideas into</span><br><span class="gradient" data-i18n="hero_title_2">experiences.</span></h1>
+          <p class="lead" data-i18n="hero_lead">We create strategy-focused worlds where interconnected systems, meaningful decisions, and attention to detail shape the experience.</p>
+          <div class="actions"><a class="btn primary" href="#projects"><span data-i18n="hero_button_1">Explore our work</span> <span>↗</span></a><a class="btn" href="#contact"><span data-i18n="hero_button_2">Contact the studio</span> <span>↗</span></a></div>
+          <div class="hero-meta"><span data-i18n="meta_1">Independent development</span><span data-i18n="meta_2">Strategy &amp; simulation</span><span data-i18n="meta_3">Driven by detail</span></div>
         </div>
       </div>
     </div>
 
-    <section id="about">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="section-index">01 / THE STUDIO</div><h2>Built around<br>the details.</h2></div>
-          <p class="section-intro">ZixoCore is an independent game development studio focused on thoughtful systems, immersive strategy, and carefully crafted player experiences.</p>
-        </div>
-        <div class="about-grid">
-          <article class="panel about-main">
-            <div class="eyebrow">Our direction</div>
-            <p>We believe great games are more than a collection of features. They are interconnected worlds shaped by player choices, clear design, and continuous refinement. Our goal is to turn ambitious concepts into engaging experiences.</p>
-          </article>
-          <aside class="panel focus-card">
-            <div class="stat-label">Creative focus</div>
-            <div class="stat-big">Systems<br>that connect.</div>
-            <div class="stat-copy">Strategy · Simulation · Game design</div>
-          </aside>
-        </div>
+    <section id="about"><div class="wrap">
+      <div class="section-head"><div><div class="section-index" data-i18n="about_index">01 / THE STUDIO</div><h2 data-i18n="about_title">Built around<br>the details.</h2></div><p class="section-intro" data-i18n="about_intro">ZixoCore is an independent game development studio focused on thoughtful systems, immersive strategy, and carefully crafted player experiences.</p></div>
+      <div class="about-grid">
+        <article class="panel about-main"><div class="eyebrow" data-i18n="about_label">Our direction</div><p data-i18n="about_text">We believe great games are more than a collection of features. They are interconnected worlds shaped by player choices, clear design, and continuous refinement. Our goal is to turn ambitious concepts into engaging experiences.</p></article>
+        <aside class="panel focus-card"><div class="stat-label" data-i18n="focus_label">Creative focus</div><div class="stat-big" data-i18n="focus_title">Systems<br>that connect.</div><div class="stat-copy" data-i18n="focus_copy">Strategy · Simulation · Game design</div></aside>
       </div>
-    </section>
+    </div></section>
 
-    <section id="projects">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="section-index">02 / SELECTED WORK</div><h2>Current project.</h2></div>
-          <p class="section-intro">A closer look at the project currently in development. Features and plans may evolve as development progresses.</p>
-        </div>
-        <article class="panel project">
-          <div class="project-art">
-            <div class="project-label">ZixoCore / Featured project</div>
-            <div class="project-wordmark">FRONTLINE<span>MODERN CONFLICT</span></div>
-          </div>
-          <div class="project-body">
-            <div class="project-copy">
-              <div class="status">In development</div>
-              <p>A modern strategy game concept built around country management, diplomacy, logistics, and interconnected strategic systems. Designed with a focus on meaningful decisions and a dynamic world.</p>
-            </div>
-            <a class="btn" href="https://t.me/PixelDevv" target="_blank" rel="noopener noreferrer">Contact the developer <span class="arrow" aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      </div>
-    </section>
+    <section id="projects"><div class="wrap">
+      <div class="section-head"><div><div class="section-index" data-i18n="projects_index">02 / SELECTED WORK</div><h2 data-i18n="projects_title">Current project.</h2></div><p class="section-intro" data-i18n="projects_intro">A closer look at the project currently in development. Features and plans may evolve as development progresses.</p></div>
+      <article class="panel project">
+        <div class="project-art"><div class="project-label" data-i18n="project_label">ZixoCore / Featured project</div><div class="project-wordmark">FRONTLINE<span>MODERN CONFLICT</span></div></div>
+        <div class="project-body"><div class="project-copy"><div class="status" data-i18n="project_status">In development</div><p data-i18n="project_text">A modern strategy game concept built around country management, diplomacy, logistics, and interconnected strategic systems. Designed with a focus on meaningful decisions and a dynamic world.</p></div><a class="btn" href="https://t.me/PixelDevv" target="_blank" rel="noopener noreferrer"><span data-i18n="project_button">Contact the developer</span> <span>↗</span></a></div>
+      </article>
+    </div></section>
 
-    <section id="approach">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="section-index">03 / OUR APPROACH</div><h2>Designed with intent.</h2></div>
-          <p class="section-intro">The principles that guide our creative and development process.</p>
-        </div>
-        <div class="values">
-          <article class="value"><div class="value-num">01 / DESIGN</div><h3>Meaningful systems</h3><p>Features should work together and give players room to make meaningful choices.</p></article>
-          <article class="value"><div class="value-num">02 / CRAFT</div><h3>Attention to detail</h3><p>We value clarity, consistency, and the small decisions that make a project feel complete.</p></article>
-          <article class="value"><div class="value-num">03 / PROGRESS</div><h3>Continuous improvement</h3><p>Ideas grow through iteration, testing, feedback, and a willingness to refine.</p></article>
-        </div>
+    <section id="approach"><div class="wrap">
+      <div class="section-head"><div><div class="section-index" data-i18n="approach_index">03 / OUR APPROACH</div><h2 data-i18n="approach_title">Designed with intent.</h2></div><p class="section-intro" data-i18n="approach_intro">The principles that guide our creative and development process.</p></div>
+      <div class="values">
+        <article class="value"><div class="value-num">01 / <span data-i18n="value_1_tag">DESIGN</span></div><h3 data-i18n="value_1_title">Meaningful systems</h3><p data-i18n="value_1_text">Features should work together and give players room to make meaningful choices.</p></article>
+        <article class="value"><div class="value-num">02 / <span data-i18n="value_2_tag">CRAFT</span></div><h3 data-i18n="value_2_title">Attention to detail</h3><p data-i18n="value_2_text">We value clarity, consistency, and the small decisions that make a project feel complete.</p></article>
+        <article class="value"><div class="value-num">03 / <span data-i18n="value_3_tag">PROGRESS</span></div><h3 data-i18n="value_3_title">Continuous improvement</h3><p data-i18n="value_3_text">Ideas grow through iteration, testing, feedback, and a willingness to refine.</p></article>
       </div>
-    </section>
+    </div></section>
 
-    <section id="contact">
-      <div class="wrap">
-        <div class="contact-panel">
-          <div class="contact-copy">
-            <div class="section-index">04 / GET IN TOUCH</div>
-            <h2>Let's connect.</h2>
-            <p>For studio inquiries, collaboration, questions, or feedback, contact ZixoCore by email. You can also send a direct personal message to the developer on Telegram.</p>
-          </div>
-          <div class="contact-links">
-            <a class="contact-link" href="mailto:zixocore@gmail.com">
-              <span><span class="kind">Studio email</span><span class="value">zixocore@gmail.com</span></span><span class="out" aria-hidden="true">↗</span>
-            </a>
-            <a class="contact-link" href="https://t.me/PixelDevv" target="_blank" rel="noopener noreferrer">
-              <span><span class="kind">Direct message to the developer</span><span class="value">t.me/PixelDevv</span></span><span class="out" aria-hidden="true">↗</span>
-            </a>
-          </div>
+    <section id="contact"><div class="wrap">
+      <div class="contact-panel">
+        <div class="contact-copy"><div class="section-index" data-i18n="contact_index">04 / GET IN TOUCH</div><h2 data-i18n="contact_title">Let's connect.</h2><p data-i18n="contact_text">For studio inquiries, collaboration, questions, or feedback, contact ZixoCore by email. You can also send a direct personal message to the developer on Telegram.</p></div>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:zixocore@gmail.com"><span><span class="kind" data-i18n="email_label">Studio email</span><span class="value-text">zixocore@gmail.com</span></span><span class="out">↗</span></a>
+          <a class="contact-link" href="https://t.me/PixelDevv" target="_blank" rel="noopener noreferrer"><span><span class="kind" data-i18n="telegram_label">Direct personal message to the developer</span><span class="value-text">t.me/PixelDevv</span></span><span class="out">↗</span></a>
         </div>
       </div>
-    </section>
+    </div></section>
   </main>
 
-  <footer>
-    <div class="wrap footer-inner">
-      <span>© <span id="year"></span> ZixoCore. All rights reserved.</span>
-      <a class="back-top" href="#home">Back to top ↑</a>
-      <span>Independent game development studio</span>
-    </div>
-  </footer>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> ZixoCore. <span data-i18n="rights">All rights reserved.</span></span><a class="back-top" href="#home" data-i18n="back_top">Back to top ↑</a><span data-i18n="footer_tag">Independent game development studio</span></div></footer>
+
   <script>
+    const translations = {
+      en: {
+        page_title:"ZixoCore — Independent Game Studio", page_description:"ZixoCore — independent game development studio.",
+        nav_about:"Studio",nav_projects:"Projects",nav_approach:"Approach",nav_contact:"Contact",
+        hero_eyebrow:"Independent game development studio",hero_title_1:"Ideas into",hero_title_2:"experiences.",
+        hero_lead:"We create strategy-focused worlds where interconnected systems, meaningful decisions, and attention to detail shape the experience.",
+        hero_button_1:"Explore our work",hero_button_2:"Contact the studio",meta_1:"Independent development",meta_2:"Strategy & simulation",meta_3:"Driven by detail",
+        about_index:"01 / THE STUDIO",about_title:"Built around<br>the details.",about_intro:"ZixoCore is an independent game development studio focused on thoughtful systems, immersive strategy, and carefully crafted player experiences.",
+        about_label:"Our direction",about_text:"We believe great games are more than a collection of features. They are interconnected worlds shaped by player choices, clear design, and continuous refinement. Our goal is to turn ambitious concepts into engaging experiences.",
+        focus_label:"Creative focus",focus_title:"Systems<br>that connect.",focus_copy:"Strategy · Simulation · Game design",
+        projects_index:"02 / SELECTED WORK",projects_title:"Current project.",projects_intro:"A closer look at the project currently in development. Features and plans may evolve as development progresses.",
+        project_label:"ZixoCore / Featured project",project_status:"In development",project_text:"A modern strategy game concept built around country management, diplomacy, logistics, and interconnected strategic systems. Designed with a focus on meaningful decisions and a dynamic world.",project_button:"Contact the developer",
+        approach_index:"03 / OUR APPROACH",approach_title:"Designed with intent.",approach_intro:"The principles that guide our creative and development process.",
+        value_1_tag:"DESIGN",value_1_title:"Meaningful systems",value_1_text:"Features should work together and give players room to make meaningful choices.",
+        value_2_tag:"CRAFT",value_2_title:"Attention to detail",value_2_text:"We value clarity, consistency, and the small decisions that make a project feel complete.",
+        value_3_tag:"PROGRESS",value_3_title:"Continuous improvement",value_3_text:"Ideas grow through iteration, testing, feedback, and a willingness to refine.",
+        contact_index:"04 / GET IN TOUCH",contact_title:"Let's connect.",contact_text:"For studio inquiries, collaboration, questions, or feedback, contact ZixoCore by email. You can also send a direct personal message to the developer on Telegram.",
+        email_label:"Studio email",telegram_label:"Direct personal message to the developer",rights:"All rights reserved.",back_top:"Back to top ↑",footer_tag:"Independent game development studio"
+      },
+      ru: {
+        page_title:"ZixoCore — Независимая игровая студия",page_description:"ZixoCore — независимая студия разработки игр.",
+        nav_about:"Студия",nav_projects:"Проекты",nav_approach:"Подход",nav_contact:"Связаться",
+        hero_eyebrow:"Независимая студия разработки игр",hero_title_1:"Превращаем идеи",hero_title_2:"в впечатления.",
+        hero_lead:"Мы создаём стратегические игровые миры, в которых взаимосвязанные системы, значимые решения и внимание к деталям формируют игровой опыт.",
+        hero_button_1:"Наши проекты",hero_button_2:"Связаться со студией",meta_1:"Независимая разработка",meta_2:"Стратегии и симуляторы",meta_3:"Внимание к деталям",
+        about_index:"01 / О СТУДИИ",about_title:"Всё решают<br>детали.",about_intro:"ZixoCore — независимая студия разработки игр. Мы уделяем внимание продуманным системам, глубокому стратегическому геймплею и качеству игрового опыта.",
+        about_label:"Наше направление",about_text:"Мы считаем, что хорошая игра — это не просто набор функций. Это взаимосвязанный мир, который формируется решениями игрока, понятным дизайном и постоянным совершенствованием. Наша цель — превращать амбициозные идеи в увлекательные игровые проекты.",
+        focus_label:"Творческое направление",focus_title:"Системы,<br>которые связаны.",focus_copy:"Стратегии · Симуляторы · Геймдизайн",
+        projects_index:"02 / НАШИ ПРОЕКТЫ",projects_title:"Текущий проект.",projects_intro:"Знакомство с проектом, который сейчас находится в разработке. Его возможности и планы могут меняться по мере разработки.",
+        project_label:"ZixoCore / Основной проект",project_status:"В разработке",project_text:"Концепция современной стратегической игры, основанной на управлении государством, дипломатии, логистике и взаимосвязанных стратегических системах. Особое внимание уделяется значимым решениям и динамичному игровому миру.",project_button:"Написать разработчику",
+        approach_index:"03 / НАШ ПОДХОД",approach_title:"Каждое решение имеет смысл.",approach_intro:"Принципы, которыми мы руководствуемся в творческом процессе и разработке.",
+        value_1_tag:"ДИЗАЙН",value_1_title:"Продуманные системы",value_1_text:"Игровые механики должны работать вместе и давать игроку возможность принимать значимые решения.",
+        value_2_tag:"КАЧЕСТВО",value_2_title:"Внимание к деталям",value_2_text:"Мы ценим ясность, последовательность и небольшие решения, благодаря которым проект ощущается завершённым.",
+        value_3_tag:"РАЗВИТИЕ",value_3_title:"Постоянное улучшение",value_3_text:"Идеи развиваются благодаря итерациям, тестированию, обратной связи и готовности совершенствовать результат.",
+        contact_index:"04 / КОНТАКТЫ",contact_title:"Будем на связи.",contact_text:"По вопросам студии, сотрудничества, предложениям или отзывам можно написать на электронную почту ZixoCore. Также разработчику можно отправить личное сообщение в Telegram.",
+        email_label:"Почта студии",telegram_label:"Личное сообщение разработчику",rights:"Все права защищены.",back_top:"Наверх ↑",footer_tag:"Независимая студия разработки игр"
+      }
+    };
+
+    function chooseLanguage(){
+      const languages = Array.isArray(navigator.languages) ? navigator.languages : [navigator.language || "en"];
+      for (const item of languages) {
+        const code = String(item || "").toLowerCase().split("-")[0];
+        if (code === "ru") return "ru";
+        if (code === "en") return "en";
+      }
+      return "en";
+    }
+
+    const language = chooseLanguage();
+    const dictionary = translations[language];
+    document.documentElement.lang = language;
+    document.title = dictionary.page_title;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute("content", dictionary.page_description);
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+      const key = element.getAttribute("data-i18n");
+      if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+        element.innerHTML = dictionary[key];
+      }
+    });
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
