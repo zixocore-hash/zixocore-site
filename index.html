@@ -3,92 +3,203 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b10">
-  <meta name="description" content="ZixoCore — independent game development. Discover FRONTLINE: Modern Conflict.">
-  <title>ZixoCore — Independent Game Development</title>
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="ZixoCore is an independent game development studio creating ambitious strategy experiences.">
+  <title>ZixoCore — Independent Game Studio</title>
   <style>
-    :root{color-scheme:dark;--bg:#090b10;--panel:#11151e;--line:#242b38;--text:#f3f5f8;--muted:#9aa5b5;--accent:#a7c7ff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1a2940 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em}.mark{width:36px;height:36px;border:1px solid #60718e;border-radius:10px;display:grid;place-items:center;background:linear-gradient(145deg,#202c40,#10141d);color:#c5d9ff;font-size:18px}
-    nav{display:flex;gap:26px;color:var(--muted);font-size:14px}nav a:hover,.text-link:hover{color:white}
-    .hero{padding:112px 0 100px;max-width:800px}.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
-    h1{font-size:clamp(48px,9vw,88px);line-height:.99;letter-spacing:-.065em;margin:22px 0}.hero p{max-width:600px;color:var(--muted);font-size:18px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}
-    .btn.primary{background:#dce8ff;color:#101722;border-color:#dce8ff}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-    section{padding:70px 0;border-top:1px solid #ffffff12}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
-    h2{font-size:clamp(28px,5vw,42px);letter-spacing:-.04em;margin:8px 0}.muted{color:var(--muted)}
-    .card{background:linear-gradient(145deg,#151b27,#0e121a);border:1px solid var(--line);border-radius:16px;padding:30px}
-    .project-top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.tag{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c3d8ff;border:1px solid #3a4c68;padding:6px 10px;border-radius:99px}
-    .project-title{font-size:clamp(26px,5vw,40px);font-weight:800;letter-spacing:-.04em;margin:22px 0 8px}.project-desc{max-width:700px;color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.mini{padding:24px;border:1px solid var(--line);border-radius:13px;background:#10141c}.mini h3{margin:0 0 8px}.mini p{margin:0;color:var(--muted);font-size:14px}
-    .contact{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.contact p{max-width:560px;color:var(--muted)}
-    footer{padding:28px 0;color:#758092;font-size:13px;border-top:1px solid #ffffff12;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:650px){header{height:auto;padding:18px 0;align-items:flex-start;gap:18px;flex-direction:column}nav{gap:18px;flex-wrap:wrap}.hero{padding:80px 0 70px}.grid{grid-template-columns:1fr}.card{padding:22px}.section-head{display:block}}
+    :root{
+      color-scheme:dark;--bg:#080b12;--surface:#0e1420;--surface2:#121b2a;
+      --line:rgba(174,198,232,.14);--text:#f3f6fb;--muted:#9aa9bd;
+      --blue:#a9caff;--blue2:#6e9edb;--max:1160px
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:
+      radial-gradient(ellipse at 82% 0%,rgba(53,91,145,.22),transparent 34%),
+      radial-gradient(ellipse at 0% 45%,rgba(34,57,91,.15),transparent 35%),var(--bg);
+      color:var(--text);font:15px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,#739dd5 48%,transparent)}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,18,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:13px;font-size:14px;font-weight:850;letter-spacing:.18em}
+    .logo{width:38px;height:38px;border:1px solid rgba(169,202,255,.45);border-radius:11px;display:grid;place-items:center;
+      background:linear-gradient(145deg,#1c2b43,#0c111b);color:#d8e7ff;font-size:19px;box-shadow:0 0 28px rgba(93,139,202,.13)}
+    nav{display:flex;align-items:center;gap:30px;color:#a8b4c5;font-size:13px}
+    nav a{transition:color .2s}nav a:hover{color:#fff}
+    .nav-contact{padding:9px 14px;border:1px solid var(--line);border-radius:8px;color:#e4edfa}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;right:-110px;top:75px;width:510px;height:510px;border:1px solid rgba(155,190,239,.10);border-radius:50%;
+      box-shadow:0 0 0 55px rgba(155,190,239,.025),0 0 0 110px rgba(155,190,239,.018);pointer-events:none}
+    .hero-inner{position:relative;z-index:1;max-width:780px;padding:100px 0 110px}
+    .eyebrow{display:flex;align-items:center;gap:11px;color:var(--blue);font-size:11px;font-weight:750;letter-spacing:.22em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:27px;height:1px;background:var(--blue2)}
+    h1{font-size:clamp(54px,8.2vw,98px);line-height:.98;letter-spacing:-.075em;margin:27px 0 24px;font-weight:780}
+    .gradient{background:linear-gradient(105deg,#f5f8ff 5%,#a9caff 58%,#7297c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:620px;color:#a8b4c5;font-size:clamp(16px,2vw,19px);line-height:1.8}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:700;transition:transform .2s,border-color .2s,background .2s}
+    .btn:hover{transform:translateY(-2px);border-color:rgba(169,202,255,.5)}
+    .btn.primary{background:linear-gradient(135deg,#dceaff,#a9caff);color:#101927;border-color:#c5dcff}
+    .hero-note{margin-top:65px;padding-top:18px;border-top:1px solid var(--line);display:flex;gap:30px;flex-wrap:wrap;color:#75849a;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    section{padding:100px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+    .section-index{color:#6f86a5;font-size:11px;letter-spacing:.17em}
+    h2{font-size:clamp(32px,5vw,51px);line-height:1.08;letter-spacing:-.055em;margin:15px 0 0}
+    .section-intro{max-width:450px;color:var(--muted);font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+    .panel{border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,rgba(19,28,43,.88),rgba(12,17,26,.92));padding:32px}
+    .about-main p{max-width:690px;color:#aab6c7;font-size:16px}
+    .stat-label{color:#7f91a9;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+    .stat-big{font-size:35px;letter-spacing:-.05em;font-weight:750;margin:12px 0 4px}
+    .stat-copy{color:var(--muted);font-size:13px}
+    .project{position:relative;overflow:hidden;padding:0}
+    .project-art{min-height:265px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;position:relative;
+      background:linear-gradient(115deg,rgba(8,13,22,.1),rgba(8,13,22,.72)),
+      radial-gradient(ellipse at 76% 25%,rgba(113,157,216,.36),transparent 28%),
+      linear-gradient(135deg,#1a2b43,#101827 55%,#0b1019)}
+    .project-art:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.8%,rgba(190,215,255,.08) 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,rgba(190,215,255,.07) 50%,transparent 50.2%);background-size:48px 48px;opacity:.42;mask-image:linear-gradient(90deg,transparent,#000)}
+    .project-art>*{position:relative}
+    .project-label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#c3d9fa}
+    .project-wordmark{font-size:clamp(34px,6vw,62px);font-weight:850;letter-spacing:-.07em;line-height:1}
+    .project-wordmark span{display:block;font-size:.38em;letter-spacing:.25em;margin-top:10px;color:#b6c7df}
+    .project-body{padding:30px 34px 34px;display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+    .project-body p{max-width:700px;color:var(--muted);margin:10px 0 0}
+    .status{display:inline-flex;align-items:center;gap:8px;color:#b9cbe3;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+    .status:before{content:"";width:7px;height:7px;border-radius:50%;background:#83b2ed;box-shadow:0 0 12px #83b2ed}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .value{padding:25px;border:1px solid var(--line);border-radius:12px;background:rgba(16,23,35,.65)}
+    .value-num{color:#7597c4;font-size:11px;letter-spacing:.15em}
+    .value h3{font-size:17px;margin:19px 0 7px}
+    .value p{font-size:13px;color:var(--muted);margin:0}
+    .contact-panel{display:flex;justify-content:space-between;align-items:center;gap:35px;padding:38px;border:1px solid rgba(169,202,255,.2);border-radius:14px;
+      background:radial-gradient(ellipse at 85% 0%,rgba(77,119,178,.18),transparent 45%),#101722}
+    .contact-panel p{max-width:560px;color:var(--muted);margin-bottom:0}
+    .contact-links{display:flex;flex-direction:column;gap:12px;min-width:230px}
+    .contact-link{display:flex;justify-content:space-between;gap:18px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;font-size:13px}
+    .contact-link span:last-child{color:var(--blue)}
+    footer{padding:27px 0 35px;color:#718097;font-size:11px;letter-spacing:.04em}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){
+      .wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:auto;min-height:72px;gap:18px;flex-wrap:wrap;padding:15px 0}
+      nav{gap:15px;flex-wrap:wrap;font-size:12px}.nav-contact{padding:7px 10px}
+      .hero{min-height:590px}.hero:after{right:-310px;top:140px}
+      .hero-inner{padding:85px 0}.hero-note{margin-top:45px;gap:15px}
+      section{padding:75px 0}.section-head{display:block}.section-intro{margin-top:17px}
+      .about-grid{grid-template-columns:1fr}.values{grid-template-columns:1fr}
+      .contact-panel{align-items:stretch;flex-direction:column;padding:26px}.contact-links{min-width:0}
+      .project-body{padding:25px}.project-art{min-height:230px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="#home" aria-label="ZixoCore home"><span class="mark">Z</span><span>ZIXOCORE</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-    </nav>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="ZixoCore home"><span class="logo">Z</span><span>ZIXOCORE</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">Studio</a><a href="#projects">Projects</a><a href="#values">Approach</a><a class="nav-contact" href="#contact">Contact ↗</a>
+      </nav>
+    </div>
   </header>
 
   <main>
     <div class="wrap" id="home">
       <div class="hero">
-        <div class="eyebrow">Independent game development</div>
-        <h1>Building worlds.<br><span style="color:#9ebbe9">Creating experiences.</span></h1>
-        <p>ZixoCore is an independent game development initiative focused on creating engaging digital worlds and gameplay experiences.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">Explore projects <span aria-hidden="true">&nbsp;↗</span></a>
-          <a class="btn" href="https://t.me/qymikbio" target="_blank" rel="noopener noreferrer">Telegram contact ↗</a>
+        <div class="hero-inner">
+          <div class="eyebrow">Independent game development studio</div>
+          <h1>Ideas into<br><span class="gradient">experiences.</span></h1>
+          <p class="lead">We build strategy-focused worlds where systems, decisions, and details come together to create memorable gameplay.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Discover our work <span>↗</span></a>
+            <a class="btn" href="#contact">Get in touch <span>↗</span></a>
+          </div>
+          <div class="hero-note"><span>Independent development</span><span>Strategy &amp; simulation</span><span>Built with purpose</span></div>
         </div>
       </div>
     </div>
 
     <section id="about">
       <div class="wrap">
-        <div class="eyebrow">01 / About</div>
-        <div class="section-head"><h2>About ZixoCore</h2></div>
-        <p class="muted" style="max-width:760px">ZixoCore is an independent development project with a focus on thoughtful design, immersive strategy gameplay, and continuous improvement. This website is the official place for project information and updates.</p>
+        <div class="section-head">
+          <div><div class="section-index">01 — THE STUDIO</div><h2>Built around<br>the details.</h2></div>
+          <p class="section-intro">ZixoCore is an independent game development studio focused on thoughtful systems, immersive strategy, and carefully crafted player experiences.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel about-main">
+            <div class="eyebrow">Our direction</div>
+            <p>We believe great games are more than a collection of features. They are interconnected worlds shaped by player choices, clear design, and constant iteration. Our goal is to turn ambitious concepts into engaging experiences.</p>
+          </div>
+          <div class="panel">
+            <div class="stat-label">Our focus</div>
+            <div class="stat-big">Systems<br>that connect.</div>
+            <div class="stat-copy">Strategy · Simulation · Game design</div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="projects">
       <div class="wrap">
-        <div class="eyebrow">02 / Projects</div>
-        <div class="section-head"><h2>In development</h2></div>
-        <article class="card">
-          <div class="project-top"><span class="tag">Featured project</span><span class="muted" style="font-size:13px">Game development</span></div>
-          <div class="project-title">FRONTLINE: Modern Conflict</div>
-          <p class="project-desc">A modern strategy game concept focused on country management, diplomacy, logistics, and large-scale conflict. The project is currently in development. Features and release plans may change as development progresses.</p>
-          <a class="text-link" href="https://t.me/qymikbio" target="_blank" rel="noopener noreferrer">Follow project updates on Telegram ↗</a>
+        <div class="section-head">
+          <div><div class="section-index">02 — SELECTED WORK</div><h2>Current project.</h2></div>
+          <p class="section-intro">A look at what we are working on. Development details and plans may evolve over time.</p>
+        </div>
+        <article class="panel project">
+          <div class="project-art">
+            <div class="project-label">ZixoCore / Game project</div>
+            <div class="project-wordmark">FRONTLINE<span>MODERN CONFLICT</span></div>
+          </div>
+          <div class="project-body">
+            <div>
+              <div class="status">In development</div>
+              <p>A modern strategy game concept built around country management, diplomacy, logistics, and complex interconnected systems. Designed with a focus on meaningful decisions and a living strategic world.</p>
+            </div>
+            <a class="btn" href="https://t.me/PixelDevv" target="_blank" rel="noopener noreferrer">Developer updates ↗</a>
+          </div>
         </article>
       </div>
     </section>
 
-    <section>
+    <section id="values">
       <div class="wrap">
-        <div class="eyebrow">03 / Principles</div>
-        <div class="grid">
-          <div class="mini"><h3>Gameplay first</h3><p>Building systems and experiences around meaningful player choices.</p></div>
-          <div class="mini"><h3>Continuous development</h3><p>Improving ideas through iteration, testing, and feedback.</p></div>
+        <div class="section-head">
+          <div><div class="section-index">03 — OUR APPROACH</div><h2>Designed with intent.</h2></div>
+          <p class="section-intro">A few principles that guide the way we approach development.</p>
+        </div>
+        <div class="values">
+          <article class="value"><div class="value-num">01 / DESIGN</div><h3>Meaningful systems</h3><p>Features should work together and give players room to make meaningful choices.</p></article>
+          <article class="value"><div class="value-num">02 / CRAFT</div><h3>Attention to detail</h3><p>We value clarity, consistency, and the small decisions that make a project feel complete.</p></article>
+          <article class="value"><div class="value-num">03 / PROGRESS</div><h3>Always improving</h3><p>Ideas grow through iteration, testing, feedback, and a willingness to refine.</p></article>
         </div>
       </div>
     </section>
 
     <section id="contact">
-      <div class="wrap contact">
-        <div><div class="eyebrow">04 / Contact</div><h2>Get in touch.</h2><p>For questions, feedback, and project updates, contact ZixoCore through the official Telegram link.</p></div>
-        <a class="btn primary" href="https://t.me/qymikbio" target="_blank" rel="noopener noreferrer">@qymikbio ↗</a>
+      <div class="wrap">
+        <div class="contact-panel">
+          <div>
+            <div class="section-index">04 — CONTACT</div>
+            <h2>Let's connect.</h2>
+            <p>For business inquiries, collaboration, questions, or feedback, use the official studio email or contact the developer on Telegram.</p>
+          </div>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:zixocore@gmail.com"><span>Studio email</span><span>↗</span></a>
+            <a class="contact-link" href="https://t.me/PixelDevv" target="_blank" rel="noopener noreferrer"><span>Developer Telegram</span><span>@PixelDevv ↗</span></a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="wrap"><span>© <span id="year"></span> ZixoCore. All rights reserved.</span><span>Independent game development</span></footer>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> ZixoCore. All rights reserved.</span>
+      <span>Independent game development studio</span>
+    </div>
+  </footer>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
